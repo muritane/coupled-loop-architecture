@@ -1,4 +1,6 @@
-# Initial experiment: adaptive computational infrastructure
+# Regression experiment: adaptive computational infrastructure
+
+This existing scenario isolates shared power, thermal feedback and generated maintenance opportunities. It remains a small executable regression case. It does not define the general architecture or the principal research environment; see [human–phone–environment](human-phone-environment.md) for the broader proposed testbed.
 
 A deliberately bounded, deterministic shared scenario rather than independent arithmetic examples. One primary compute node and one installed standby share a power budget. Work arrives with deadlines. The primary produces heat and accumulates wear when processing; cooling competes with compute and preparation for power. Delayed observations drive cooling and coordination. The standby needs consecutive powered preparation ticks before it can serve work. Primary maintenance takes multiple ticks and restores wear; routing to a ready standby permits continued service during maintenance.
 

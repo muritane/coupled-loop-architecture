@@ -10,7 +10,13 @@ How do feedback processes, operating at different timescales under finite resour
 
 Components implement local mechanisms. Loops organize interactions across components; loops can themselves participate in higher-order relations. Shared code is distinct from shared runtime resources. Joint viability requires compatible timing, resources, observations, authority and effects. Opportunity windows can be generated, not merely detected.
 
-See [foundations](docs/foundations.md) for the architecture, [experiment protocol](docs/experiment.md) for the executable scenario, and [research directions](docs/research.md) for falsifiable extensions.
+See [foundations](docs/foundations.md) for the architecture, [loop organization](docs/loop-organization.md) for heterogeneous interacting loops and their management, [human–phone–environment](docs/human-phone-environment.md) for the proposed next research environment, [infrastructure experiment](docs/experiment.md) for the existing executable regression case, and [research directions](docs/research.md) for falsifiable extensions.
+
+## Research focus
+
+The primary question is not thermal regulation or the optimization of a single participant. It is how many heterogeneous feedback processes can form coherent, temporarily coupled, mutually supporting systems without requiring every process to understand or control the whole. A human, a phone and a changing environment provide a richer prospective testbed for sensing, modeling, action, communication, recovery, delegation and capability generation. The human and phone are distinct participants with partial observations, different timescales and complementary capabilities; neither is assumed to be a universal controller.
+
+Heat is one instance of a quantity whose evolution changes the conditions for other processes. The existing infrastructure experiment is retained as a bounded regression case, not the organizing theme of the project. The next implementation should make loops and their interactions first-class and support observable changes to their organization. The human–phone scenario and generalized loop runtime are currently specifications, not implemented features.
 
 ## Run
 
