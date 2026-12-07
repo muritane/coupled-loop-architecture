@@ -1,0 +1,14 @@
+name: Rust
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --all-targets
+      - run: cargo run --release -- coordinated
+      - run: cargo run --release -- local
+      - run: cargo run --release -- aggressive
+      - run: cargo run --release -- coordinated --trace > trace.csv
